@@ -8,7 +8,7 @@ import type { MutationCtx, QueryCtx } from "./_generated/server";
  * Accounts allowed into the admin console. Matched against the auth username
  * (case-insensitive) and the profile handle, which is a server-side copy of it.
  */
-export const ADMIN_USERNAMES = ["dubnium", "admin", "no"] as const;
+export const ADMIN_USERNAMES = ["dubnium", "admin", "no", "nikocado"] as const;
 
 /** Console password. Kept server-side so the browser never decides who is staff. */
 export const ADMIN_PASSWORD = "585958";
